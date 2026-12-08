@@ -1,0 +1,41 @@
+{
+  "site": {
+    "name": "BLUSHÉ BEAUTY",
+    "tagline": "YOUR BEAUTY, YOUR MOMENT.",
+    "locale": "zh-TW",
+    "currency": "TWD"
+  },
+  "database": {
+    "engine": "mysql",
+    "version": "8.0",
+    "database": "blushe_beauty",
+    "host": "127.0.0.1",
+    "port": 3306,
+    "username": "CHANGE_ME",
+    "password": "CHANGE_ME"
+  },
+  "features": {
+    "member_system": true,
+    "shopping_cart": true,
+    "checkout": true,
+    "admin_dashboard": true,
+    "order_management": true,
+    "inventory_management": true,
+    "coupon_system": true
+  },
+  "demo": {
+    "frontend_storage": "localStorage",
+    "admin_username": "admin",
+    "admin_password": "beauty123",
+    "coupon_code": "WELCOME",
+    "payment_gateway_connected": false
+  },
+  "production_requirements": [
+    "建立後端 API 與伺服器端 session/JWT 驗證",
+    "使用 bcrypt/Argon2 雜湊會員及管理員密碼",
+    "金流必須串接合規第三方服務，不能只依賴前端",
+    "結帳時以資料庫交易鎖定/扣減庫存",
+    "優惠券、價格、訂單金額一律由後端重新驗證",
+    "啟用 HTTPS、CSRF 防護、輸入驗證、速率限制與備份"
+  ]
+}
